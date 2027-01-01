@@ -1,6 +1,6 @@
 # 🌸 Flower Garden
 
-A garden that never wilts, made for Zaiba.
+A garden that never wilts.
 
 **[Open the garden](https://iffath404.github.io/flower_garden/)** and tap to begin, with your sound on.
 
